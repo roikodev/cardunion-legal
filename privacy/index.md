@@ -1,6 +1,6 @@
 # Card Union Privacy Policy
 
-Last updated: 3 December 2026
+Last updated: 5 December 2026
 
 Card Union is an unofficial fan app for Battle Spirits players. It is not
 affiliated with, endorsed by or sponsored by Bandai. All card illustrations and
