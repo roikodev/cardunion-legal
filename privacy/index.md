@@ -1,6 +1,6 @@
 # Card Union Privacy Policy
 
-Last updated: 6 November 2026
+Last updated: 5 December 2026
 
 Card Union is an unofficial fan app for Battle Spirits players. It is not
 affiliated with, endorsed by or sponsored by Bandai. All card illustrations and
@@ -22,6 +22,9 @@ card text belong to Bandai.
 - **Issue reports:** when you report a problem with the app or a card, what you
   write, which card it is about, and your app version, system, device model and
   app language.
+- **Notifications:** if you allow them, a code that lets us send notifications
+  to your device, your app language (to word them), and which notifications you
+  have turned on or off.
 
 We don't collect your location, contacts or payment details. There are no ads,
 no outside analytics and no tracking across other apps or websites.
@@ -30,8 +33,10 @@ no outside analytics and no tracking across other apps or websites.
 
 Only to run Card Union: to sign you in and keep your account secure, keep your
 decks and posts, show your profile and posts to other players, rank popular
-cards, send account emails (sign-in codes and password resets), and review
-reports.
+cards, send account emails (sign-in codes and password resets), send
+announcements as notifications if you allow them, and review reports. You can
+turn notifications off in **Settings > Notifications**, or in your device's
+settings.
 
 Your profile, articles, comments and their photos are visible to everyone in the
 app. Your decks stay private unless you share them. Popular cards are ranked
@@ -45,6 +50,7 @@ Only the service providers that run Card Union for us:
 - our hosting provider, which runs our database and sign-in
 - our storage provider, which keeps profile pictures and photos and delivers card pictures
 - our email provider, which sends account emails
+- Expo, which passes our notifications to Apple to deliver to your device
 - Google or Apple, only if you sign in with them
 - Apple, which runs the TestFlight beta and gives us crash reports and the feedback you choose to send
 
@@ -61,6 +67,9 @@ card website, which then sees your device's IP address.
 - An article or comment you delete is hidden at once, and removed for good when
   you delete your account.
 - Sign-in codes are erased within two days.
+- Your device's notification code: until you sign out on that device, delete
+  your account, or the device stops accepting notifications. A sent
+  notification's record: 30 days.
 - The cards you open: 90 days.
 - Our database provider keeps backups for a short time, then removes them.
 
