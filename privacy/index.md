@@ -1,6 +1,6 @@
 # Card Union Privacy Policy
 
-Last updated: 5 December 2026
+Last updated: 26 December 2026
 
 Card Union is an unofficial fan app for Battle Spirits players. It is not
 affiliated with, endorsed by or sponsored by Bandai. All card illustrations and
@@ -14,6 +14,8 @@ card text belong to Bandai.
 - **Your profile:** your username, nickname and profile picture.
 - **What you create:** decks, articles, comments, the photos you add, likes,
   bookmarks, the players you block and the reports you send.
+- **Community rules:** which version of the Community Policy you agreed to and
+  when, and any limit we place on your articles, with its reason and dates.
 - **Sign-in security:** records of your sign-ins and of the devices you have
   confirmed with an emailed code, which can include a device's IP address and
   description.
@@ -63,7 +65,8 @@ card website, which then sees your device's IP address.
 
 ## How long we keep it
 
-- Your account and everything you created: until you delete your account.
+- Your account, your community rules records and everything you created: until
+  you delete your account.
 - An article or comment you delete is hidden at once, and removed for good when
   you delete your account.
 - Sign-in codes are erased within two days.
