@@ -1,6 +1,6 @@
 # Card Union Privacy Policy
 
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 Card Union is an unofficial fan app for Battle Spirits players. It is not
 affiliated with, endorsed by or sponsored by Bandai. All card illustrations and
@@ -80,8 +80,8 @@ card website, which then sees your device's IP address.
 
 In the app: **Settings > Account > Delete Account**. It removes your account,
 profile, decks, articles, comments, photos, likes, bookmarks and the cards you
-opened, and the comments others left on your articles. Reports you sent are kept
-without your name, so they can still be acted on.
+opened, and the comments others left on your articles and decks. Reports you
+sent are kept without your name, so they can still be acted on.
 
 You can also ask us to see, correct or delete your data through **Contact Us**.
 
