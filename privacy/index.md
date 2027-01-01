@@ -1,6 +1,6 @@
 # Card Union Privacy Policy
 
-Last updated: 27 December 2026
+Last updated: 1 January 2027
 
 Card Union is an unofficial fan app for Battle Spirits players. It is not
 affiliated with, endorsed by or sponsored by Bandai. All card illustrations and
@@ -21,6 +21,9 @@ card text belong to Bandai.
   description.
 - **Cards you open:** while you're signed in, which cards you open and when,
   once a day per card.
+- **Prices you look up:** we count how many card prices your account looks up
+  each day, to prevent bulk copying. Which cards you looked up is deleted the
+  next day, and the daily counts after 60 days.
 - **Issue reports:** when you report a problem with the app or a card, what you
   write, which card it is about, and your app version, system, device model and
   app language.
