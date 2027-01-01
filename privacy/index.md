@@ -1,6 +1,6 @@
 # Card Union Privacy Policy
 
-Last updated: 1 January 2027
+Last updated: 2 January 2027
 
 Card Union is an unofficial fan app for Battle Spirits players. It is not
 affiliated with, endorsed by or sponsored by Bandai. All card illustrations and
@@ -15,10 +15,12 @@ card text belong to Bandai.
 - **What you create:** decks, articles, comments, the photos you add, likes,
   bookmarks, the players you block and the reports you send.
 - **Community rules:** which version of the Community Policy you agreed to and
-  when, and any limit we place on your articles, with its reason and dates.
-- **Sign-in security:** records of your sign-ins and of the devices you have
-  confirmed with an emailed code, which can include a device's IP address and
-  description.
+  when, and any limit we place on your articles or price look-ups, with its
+  reason and dates.
+- **Sign-in security:** records of your sign-ins, of the devices you have
+  confirmed with an emailed code and of the browsers you have signed in with the
+  app, which can include an IP address and a description of the device or
+  browser.
 - **Cards you open:** while you're signed in, which cards you open and when,
   once a day per card.
 - **Prices you look up:** we count how many card prices your account looks up
@@ -39,14 +41,15 @@ no outside analytics and no tracking across other apps or websites.
 Only to run Card Union: to sign you in and keep your account secure, keep your
 decks and posts, show your profile and posts to other players, rank popular
 cards, send account emails (sign-in codes and password resets), send
-announcements as notifications if you allow them, and review reports. You can
-turn notifications off in **Settings > Notifications**, or in your device's
-settings.
+notifications if you allow them (announcements, and comments, replies and likes
+on your articles and comments), and review reports. You can turn each kind off in
+**Settings > Notifications**, or all of them in your device's settings.
 
-Your profile, articles, comments and their photos are visible to everyone in the
-app. Your decks stay private unless you share them. Popular cards are ranked
-from saved decks, public and private, from articles and likes, and from how
-many players open each card; only totals are shown.
+Your profile, articles, comments and their photos are visible to everyone in
+Card Union, in the app and on the web. Your decks stay private unless you share
+them. Popular cards are ranked from saved decks, public and private, from
+articles and likes, and from how many players open each card; only totals are
+shown.
 
 ## Who handles it
 
@@ -54,8 +57,11 @@ Only the service providers that run Card Union for us:
 
 - our hosting provider, which runs our database and sign-in
 - our storage provider, which keeps profile pictures and photos and delivers card pictures
+- our website provider, which delivers Card Union on the web and, as with any
+  website, sees your browser's IP address
 - our email provider, which sends account emails
-- Expo, which passes our notifications to Apple to deliver to your device
+- Expo, which passes our notifications to Apple or Google to deliver to your
+  device
 - Google or Apple, only if you sign in with them
 - Apple, which runs the TestFlight beta and gives us crash reports and the feedback you choose to send
 
@@ -73,6 +79,7 @@ card website, which then sees your device's IP address.
 - An article or comment you delete is hidden at once, and removed for good when
   you delete your account.
 - Sign-in codes are erased within two days.
+- On the web, your browser keeps you signed in until you sign out.
 - Your device's notification code: until you sign out on that device, delete
   your account, or the device stops accepting notifications. A sent
   notification's record: 30 days.
@@ -81,10 +88,10 @@ card website, which then sees your device's IP address.
 
 ## Deleting your account
 
-In the app: **Settings > Account > Delete Account**. It removes your account,
-profile, decks, articles, comments, photos, likes, bookmarks and the cards you
-opened, and the comments others left on your articles and decks. Reports you
-sent are kept without your name, so they can still be acted on.
+In the app or on the web: **Settings > Account > Delete Account**. It removes
+your account, profile, decks, articles, comments, photos, likes, bookmarks and
+the cards you opened, and the comments others left on your articles and decks.
+Reports you sent are kept without your name, so they can still be acted on.
 
 You can also ask us to see, correct or delete your data through **Contact Us**.
 
