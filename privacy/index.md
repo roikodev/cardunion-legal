@@ -39,9 +39,9 @@ no outside analytics and no tracking across other apps or websites.
 Only to run Card Union: to sign you in and keep your account secure, keep your
 decks and posts, show your profile and posts to other players, rank popular
 cards, send account emails (sign-in codes and password resets), send
-notifications if you allow them (announcements, and comments, replies and likes
-on your articles and comments), and review reports. You can turn each kind off
-in **Settings > Notifications**, or all of them in your device's settings.
+announcements as notifications if you allow them, and review reports. You can
+turn notifications off in **Settings > Notifications**, or in your device's
+settings.
 
 Your profile, articles, comments and their photos are visible to everyone in the
 app. Your decks stay private unless you share them. Popular cards are ranked
